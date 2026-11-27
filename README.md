@@ -1,4 +1,4 @@
-# ⚡ PowerBench:A Benchmark for Agentic Retrieval and Reasoning in Power Systems
+# ⚡ PowerBench: A Benchmark for Agentic Retrieval and Reasoning in Power Systems
 
 <p align="center">
   <img src="https://img.shields.io/badge/Domain-Power%20Systems-0F766E?style=flat-square&logo=lightning&logoColor=white" alt="Power Systems">
@@ -463,7 +463,7 @@ Contributions are welcome. We encourage using this framework to contribute to be
 
 ## 📚 Citation
 
-If you find this work or the MS-FFSD dataset useful in your research, please consider citing our paper:
+If you find this work useful in your research, please consider citing our paper:
 
 ```bibtex
 @article{wang2026powerbench,
